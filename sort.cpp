@@ -132,7 +132,7 @@ int main(){
     // counting_sort(arr,n,mx);
     // radix_sort(arr,n,mx);
     // quick_sort(arr,0,n-1);
-    merge_sort(arr,0,n-1);
+    // merge_sort(arr,0,n-1);
 
     for (int i:arr){
         cout<<i<<" ";
