@@ -10,6 +10,18 @@ int mxlement(int arr[],int n){
     }
     return mx;
 }
+void insersion_sort(int arr[],int n){
+    for(int i=0;i<n;i++){
+        for(int j=i;j>0;j--){
+            if(arr[j]<arr[j-1]){
+                swap(arr[j],arr[j-1]);
+            }
+            else {
+                break;
+            }
+        }
+    }
+}
 
 void counting_sort(int arr[],int n,int k){
     int count[k+1]={0};
